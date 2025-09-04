@@ -11,7 +11,7 @@ export default function Login() {
     e.preventDefault();
 
     // Simple validation (replace with real auth logic)
-    if (email === "user@example.com" && password === "password") {
+    if (email === "1@1.com" && password === "1") {
       navigate("/dashboard"); // redirect to dashboard on success
     } else {
       alert("Invalid email or password");
